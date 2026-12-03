@@ -73,6 +73,13 @@ A `.SOU` file is a `SOU ` header followed, for each line, by a `VCTL` block (lip
 / `.SOF` files start with a big-endian index (original offset, data offset, lip-sync size, compressed size) followed by
 the MP3 / Ogg Vorbis / FLAC streams. Full Throttle uses another format; The Dig and The Curse of Monkey Island are read from their `.BUN` archives.
 
+## Documentation
+
+Two PDF guides, with French and English on facing pages:
+
+- [User guide](docs/mTALKIE-guide-FR-EN.pdf): opening a game, listening and searching, exporting, sending lines to mCASTING.
+- [Overview](docs/mTALKIE-presentation-FR-EN.pdf): what the app does in a few pages.
+
 ## Build
 
 ```bash
@@ -95,7 +102,7 @@ texte de chaque réplique : jeux LucasArts en CD (Indiana Jones and the Fate of 
 (`VOXDISK1.BUN`, `VOXDISK2.BUN`), Escape from Monkey Island (`voiceAll.m4b`), jeux Sierra en CD comme Space Quest 6
 (`RESOURCE.AUD`), Broken Sword (version ScummVM `speech1.clv`, Reforged `english.osa`, Broken Sword 2 Remastered
 `Speech_english.dat`, textes en 7 langues et personnage de chaque réplique), Thimbleweed Park (`ThimbleweedPark.ggpack2`) Flight of the Amazon Queen (`queen.1c`) Tales of Monkey Island (`2_MonkeyIsland101_pc_voice.ttarch`…) Star Trek: Judgment Rites (image du CD `STJR1.dat` ou fichiers `.VCC`) et les deux Leisure Suit Larry de CrazyBunch (Wet Dreams Don't Dry, Wet Dreams Dry Twice : voix anglaises et allemandes, textes en 8 langues), les sons de Doom (`DOOM.WAD`) et des jeux Build comme Duke Nukem 3D (`DUKE3D.GRP`). Il suffit de glisser le fichier, le jeu ou son dossier.
-Aucun fichier d'origine n'est modifié. Fait partie du DESKTOP MAC TOOLKIT.
+Aucun fichier d'origine n'est modifié. Fait partie du DESKTOP MAC TOOLKIT. Documentation en PDF, français et anglais en vis-à-vis : [guide d'utilisation](docs/mTALKIE-guide-FR-EN.pdf) et [présentation](docs/mTALKIE-presentation-FR-EN.pdf).
 
 *Pourquoi mTALKIE ?* J'ai eu besoin de mTALKIE en développant un jeu d'aventure personnel, un jeu de fan pour les fans des jeux vidéo des années 90 et 2000. Pour donner une voix à mes personnages, je revenais sans cesse aux jeux qui m'ont donné envie d'en faire un, à la façon dont leurs comédiens jouaient et dont on les dirigeait. mTALKIE me permet de retrouver une réplique précise, de la réécouter avec son texte et de la garder comme référence dans mCASTING, l'outil de casting vocal du DESKTOP MAC TOOLKIT.
 
