@@ -117,6 +117,7 @@ enum Loc {
         "about.authors": "Starbudweiser & Claude Code (Anthropic)", "about.license": "Licence MIT. © 2026 Starbudweiser.",
         "about.disclaimer": "Fourni en l'état, sans garantie. Utilisez-le avec vos propres copies des jeux.",
         "about.credit": "Sans lien avec LucasArts, Lucasfilm Games ni le projet ScummVM.", "about.support": "Soutenir le projet",
+        "about.why": "Écrite pour un jeu de fan personnel, mTALKIE est gratuite. Elle lit vos propres copies des jeux et n'en distribue rien. Les voix restent la propriété de leurs auteurs et l'usage est privé.",
     ]
 
     static let en: [String: String] = [
@@ -223,6 +224,7 @@ enum Loc {
         "about.authors": "Starbudweiser & Claude Code (Anthropic)", "about.license": "MIT License. © 2026 Starbudweiser.",
         "about.disclaimer": "Provided as is, without warranty. Use it with your own copies of the games.",
         "about.credit": "Not affiliated with LucasArts, Lucasfilm Games or the ScummVM project.", "about.support": "Support the project",
+        "about.why": "Written for a personal fan game, mTALKIE is free. It reads your own copies of the games and distributes nothing from them. The voices still belong to their authors, and use is private.",
     ]
 
     static let es: [String: String] = [
@@ -329,6 +331,7 @@ enum Loc {
         "about.authors": "Starbudweiser & Claude Code (Anthropic)", "about.license": "Licencia MIT. © 2026 Starbudweiser.",
         "about.disclaimer": "Se ofrece tal cual, sin garantía. Úselo con sus propias copias de los juegos.",
         "about.credit": "Sin relación con LucasArts, Lucasfilm Games ni el proyecto ScummVM.", "about.support": "Apoyar el proyecto",
+        "about.why": "Escrita para un juego de fans personal, mTALKIE es gratuita. Lee sus propias copias de los juegos y no distribuye nada de ellas. Las voces siguen perteneciendo a sus autores y el uso es privado.",
     ]
 
     static let it: [String: String] = [
@@ -435,6 +438,7 @@ enum Loc {
         "about.authors": "Starbudweiser & Claude Code (Anthropic)", "about.license": "Licenza MIT. © 2026 Starbudweiser.",
         "about.disclaimer": "Fornito così com'è, senza garanzia. Usalo con le tue copie dei giochi.",
         "about.credit": "Nessun legame con LucasArts, Lucasfilm Games o il progetto ScummVM.", "about.support": "Sostieni il progetto",
+        "about.why": "Scritta per un gioco amatoriale personale, mTALKIE è gratuita. Legge le tue copie dei giochi e non ne distribuisce nulla. Le voci restano dei loro autori e l'uso è privato.",
     ]
 }
 

@@ -93,6 +93,7 @@ enum About {
             label(L("about.tagline")),
             label(L("about.authors"), bold: true),
             label(L("about.license")),
+            label(L("about.why"), secondary: true),
             label(L("about.disclaimer"), secondary: true),
             label(L("about.credit"), secondary: true),
             supportLink(),
