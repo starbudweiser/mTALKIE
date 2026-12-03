@@ -4,6 +4,7 @@ extension NSWindow {
     /// Met la fenêtre au premier plan même si l'appli (accessoire, sans Dock) n'est pas encore active : depuis un menu ou un
     /// panneau, l'activation est asynchrone et `makeKeyAndOrderFront` seul laisse la première fenêtre invisible.
     @MainActor func present() {
+        if Demo.active { Demo.hide(self); return }  // captures des docs : jamais devant
         NSApp.activate()
         orderFrontRegardless()
         makeKeyAndOrderFront(nil)

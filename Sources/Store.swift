@@ -166,6 +166,14 @@ final class Store: ObservableObject {
         if let t = chosen ?? ScriptTexts.find(near: b.url) { loadTexts(t, for: b, report: chosen != nil) }
     }
 
+    /// Mode démo (captures des docs) : textes inventés posés sur les répliques.
+    func setDemoTexts(_ t: ScriptTexts) {
+        texts = t
+        var copy = lines
+        for i in copy.indices { copy[i].text = t.texts[copy[i].offset] ?? "" }
+        lines = copy
+    }
+
     func close() { player.stop(); bank = nil; lines = []; selection = []; peakCache.clear(); texts = nil; hasNames = false }
 
     // MARK: Textes

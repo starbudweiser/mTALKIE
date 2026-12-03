@@ -25,6 +25,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation, 
         Socle.brand("mTALKIE", color: Color(nsColor: BrandStyle.color))
         Socle.apply()
         BusyFlag.set(false)
+        if Demo.active { Demo.prepare() }
         buildMenu()
         showMain()
         // Mise à jour : une recherche par jour, jamais d'installation pendant un export.
@@ -37,6 +38,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation, 
             Store.shared.open(URL(fileURLWithPath: path))
         }
         debugLaunch()
+        if Demo.active { Demo.run() }
     }
 
     /// Aides d'essai, actives seulement dans la version de développement (identifiant …dev) :
@@ -137,10 +139,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation, 
         w.contentViewController = NSHostingController(rootView: ContentView())
         w.setContentSize(NSSize(width: 1180, height: 760))
         w.setFrameAutosaveName("mTALKIE.main")
-        if !w.setFrameUsingName("mTALKIE.main") { w.socleCenter() }
+        if Demo.active || !w.setFrameUsingName("mTALKIE.main") { w.socleCenter() }
         w.isReleasedWhenClosed = false
         window = w
-        if NSApp.isActive { w.makeKeyAndOrderFront(nil) } else { w.orderFrontRegardless() }
+        if Demo.active { Demo.hide(w) } else if NSApp.isActive { w.makeKeyAndOrderFront(nil) } else { w.orderFrontRegardless() }
     }
 
     @objc func showSettings() {

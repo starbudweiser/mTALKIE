@@ -1,0 +1,21 @@
+{
+  "nom": "mTALKIE",
+  "lettre": 0,
+  "accent": "#15803d",
+  "version": "2.2.1",
+  "date": [
+    "3 décembre 2026",
+    "December 3, 2026"
+  ],
+  "collection": "DESKTOP MAC TOOLKIT",
+  "auteurs": "Starbudweiser & Claude Code (Anthropic)",
+  "licence": "MIT",
+  "depot": "github.com/starbudweiser/mTALKIE",
+  "icone": "../../assets/icon-1024.png",
+  "img": "../img",
+  "sortie": "..",
+  "documents": [
+    "guide",
+    "presentation"
+  ]
+}
